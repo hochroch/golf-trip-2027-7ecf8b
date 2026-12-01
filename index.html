@@ -66,7 +66,7 @@ td input.w{min-width:200px}td input.s{min-width:60px;width:80px}
 <header class="top"><div class="toprow" id="top"></div><nav class="links" id="nav"></nav></header>
 <div class="wrap" id="app">Loading...</div>
 <script>
-const CFG = {"api": "https://zyeuhktoraggtixcksni.supabase.co/functions/v1/golf-api", "sheet": "https://docs.google.com/spreadsheets/d/1hWxmv9p0zMUomSsNnAydB0PeqTakA3ZWh24NNVNIV5M/edit"};
+const CFG = {"api": "https://zyeuhktoraggtixcksni.supabase.co/functions/v1/golf-api", "sheet": "https://docs.google.com/spreadsheets/d/1ooY0-CjomRE8E3d-mqR1E2LAZ5-LvdlHsk4TVB5nMTA/edit"};
 (function(){
 "use strict";
 const LS = window.localStorage;
@@ -304,7 +304,7 @@ function textCard(id, cls, lead){
   if(ui.edit) return '<div class="card'+(cls?" "+cls:"")+'"><div class="small">'+esc(id)+' (text)</div><textarea class="e" style="min-height:110px" data-key="'+dk("texts",id,"v")+'">'+esc(T(id))+'</textarea></div>';
   return '<div class="card'+(cls?" "+cls:"")+'">'+(lead?'<b>'+esc(lead)+'</b> ':"")+esc(T(id))+'</div>';
 }
-function editBar(){ return ui.edit?'<div class="editbar"><b>Research data editing is ON.</b> Every field below is an input. Each change saves to the shared master (and shows in the Google Sheet within about a minute); conflicts are caught per field.</div>':""; }
+function editBar(){ return ui.edit?'<div class="editbar"><b>Research data editing is ON.</b> Every field below is an input. Each change saves to the shared master (the Google Sheet mirror picks it up on its next refresh); conflicts are caught per field.</div>':""; }
 
 function secBottom(){
   const players=[1,2,3,4];
